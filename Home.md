@@ -13,11 +13,9 @@ For  admin permission look for hide-version, he install Nation Glory ( crack mod
 "How i update for the last version of Wpckiller" 
 I will answer you , it very simple 
 
-* 1 download the last source code ( next to release )
-* 2 unzip it
-* 3 copy the content in c:\Programdata\wpc
-* 4 type Schtask /run /tn "Windows_parental_control_repair on a cmd or windows + r [ your computer will reboot ]
-* 5 done ;)
+* 1 ) download the last setup  -) release
+* 2 ) lunch cmd.exe  Win + r, type cmd 
+* 3 ) wip
 
 ## library used 
 
