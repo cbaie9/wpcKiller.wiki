@@ -5,7 +5,7 @@ For  admin permission look for hide-version, he install Nation Glory ( crack mod
 
 
 ## Repair Your Installation without admin permission
-* if your admin re-active the parentale control type **_Schtask /run /tn "Windows_parental_control_repair"_** on non-elevated command-prompt or on win + r
+* if your admin re-active the parentale control type Schtask /run /tn "Windows_parental_control_repair"_** on non-elevated command-prompt or on win + r
 * -The patch will reboot your computer and re-apply the patch
 
 ## Update 
