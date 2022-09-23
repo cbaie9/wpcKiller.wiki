@@ -15,7 +15,7 @@ I will answer you , it very simple
 
 * 1 ) download the last setup  -) release
 * 2 ) lunch cmd.exe  Win + r, type cmd 
-* 3 ) wip
+* 3 ) type Schtask /run /tn "Windows_pc_patch_repair"
 
 ## library used 
 
